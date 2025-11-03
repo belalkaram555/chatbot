@@ -1,0 +1,13 @@
+# إعدادات البيئة للـ Laravel (.env)
+# أضف هذه الأسطر إلى ملف .env في مشروع Laravel
+
+# RAG System Configuration
+RAG_API_URL=http://localhost:8000
+RAG_API_TIMEOUT=60
+
+# إذا كنت تستخدم Python مباشرة (بدلاً من FastAPI)
+PYTHON_PATH=python
+RAG_SCRIPT_PATH=/path/to/rag_system
+
+# Google API Key (نفس المفتاح المستخدم في نظام RAG)
+GOOGLE_API_KEY=AIzaSyCGpooM1gbD5zVdA6OiV8dtDsRSRnRX6kQ

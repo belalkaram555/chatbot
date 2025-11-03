@@ -1,0 +1,31 @@
+{
+  "name": "THIET RAG API Server",
+  "description": "RAG (Retrieval-Augmented Generation) API Server for THIET Assistant Chatbot",
+  "keywords": ["python", "fastapi", "rag", "langchain", "gemini", "chatbot"],
+  "website": "https://github.com/yourusername/thiet-assistant",
+  "repository": "https://github.com/yourusername/thiet-assistant",
+  "logo": "https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/python.svg",
+  "success_url": "/docs",
+  "env": {
+    "GOOGLE_API_KEY": {
+      "description": "Google Gemini API Key for AI responses",
+      "required": true
+    },
+    "GROQ_API_KEY": {
+      "description": "GROQ API Key (optional)",
+      "required": false
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "stack": "heroku-22"
+}
